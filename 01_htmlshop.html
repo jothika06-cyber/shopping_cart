@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Shopping cart</title>
+    <link rel="stylesheet" href="/02_csshop.css">
+</head>
+<body>
+    <div class="brand-row">
+      <div class="scriptcart-logo">
+        <span class="Scriptcart-mark">s</span>
+        <span class="scriptcart-name">Scriptkart</span>
+        
+      </div>
+      <div class="travel-logo">
+        <span class="travel-mark">T</span>
+        <span class="travel-name">Travel</span>
+     </div>
+     <div class="delivery-location">
+     <span class="location-icon">📍</span>
+     <span class="locationStatus">Location not set</span>
+     <a href="#" id="selectLocation">Select delivery location ›</a>
+    </div>
+    </div>
+    <br>
+    <div class="search-actions">
+     <div class="search-box">
+     <span class="search-icon">⌕</span>
+     <input type="search" placeholder="Search for Products, Brands and More">
+    </div>
+
+    <!-- <a href="#" class="nav-item">☉ <span>Account</span></a> -->
+  <div class="account-menu">
+    <button class="account-trigger" id="accountTrigger">
+     <span>Account</span>
+     <span>^</span>
+    </button>
+
+    <div class="account-dropdown" id="accountDropdown">
+      <strong>Your Account</strong>
+
+      <button type="button">♙ <span>My Profile</span></button>
+      <button type="button">⬡ <span>Orders</span></button>
+      <button type="button">⚿ <span>Coupons</span></button>
+      <button type="button">◉ <span>Supercoin</span></button>
+      <button type="button">✧ <span>Flipkart Plus Zone</span></button>
+      <button type="button">▣ <span>Saved Cards &amp; Wallet</span></button>
+      <button type="button">♧ <span>Saved Addresses</span></button>
+      <button type="button">♡ <span>Wishlist</span></button>
+      <button type="button">♙ <span>Gift Cards</span></button>
+      <button type="button">♧ <span>Notifications</span></button>
+      <button type="button">⇥ <span>Logout</span></button>
+    </div>
+  </div>
+    
+    <!-- <a href="#" class="nav-item">More <span>⌄</span></a> -->
+  <div class="more-menu">
+    <button class="more-trigger" id="moreTrigger">
+      <span>More</span>
+      <span>⌄</span>
+    </button>
+
+    <div class="more-dropdown" id="moreDropdown">
+      <strong>More</strong>
+
+      <button type="button"><span>🔔</span><span>Notification Preferences</span></button>
+      <button type="button"><span>❓</span><span>24×7 Customer Care</span></button>
+      <button type="button"><span>📈</span><span>Advertise</span></button>
+      <button type="button"><span>⬇</span><span>Download App</span></button>
+    </div>
+  </div>
+  <!-- CATEGORIES -->
+   <hr>
+    <a href="#" class="nav-item cart-item" id="cartTrigger">🛒 <span>Cart</span></a>
+    </div>
+  <nav class="categories">
+    <a href="#" class="category active">
+      <span>🛍️</span><span>For You</span>
+    </a>
+    <a href="#" class="category">
+      <span>👕</span><span>Fashion</span>
+    </a>
+    <a href="#" class="category">
+      <span>📱</span><span>Mobiles</span>
+    </a>
+    <a href="#" class="category">
+      <span>💻</span><span>Electronics</span>
+    </a>
+    <a href="#" class="category">
+      <span>💄</span><span>Beauty</span>
+    </a>
+    <a href="#" class="category">
+      <span>🏠</span><span>Home</span>
+    </a>
+    <a href="#" class="category">
+      <span>📺</span><span>Appliances</span>
+    </a>
+    <a href="#" class="category">
+      <span>🧸</span><span>Toys &amp; Baby</span>
+    </a>
+    <a href="#" class="category">
+      <span>🍽️</span><span>Food</span>
+    </a>
+    <a href="#" class="category">
+      <span>🚗</span><span>Auto Accessories</span>
+    </a>
+    <a href="#" class="category">
+      <span>⚽</span><span>Sports</span>
+    </a>
+    <a href="#" class="category">
+      <span>🪑</span><span>Furniture</span>
+    </a>
+    <a href="#" class="category">
+      <span>📚</span><span>Books</span>
+    </a>
+    <a href="#" class="category">
+      <span>🛵</span><span>2 Wheelers</span>
+    </a>
+  </nav>
+    
+
+    <main>
+      <section class="product-section">
+       <h2 id="productTitle">For You</h2>
+       <div class="product-list" id="productList"></div>
+      </section>
+      <section class="cart-panel" id="cartPanel" hidden>
+      <h2>Your Cart</h2>
+     <div id="cartItems"></div>
+     <p id="cartTotal"></p>
+     <button id="placeOrderButton">Place Order</button>
+     <div id="orderMessage"></div>
+</section>
+    </main>
+
+    <footer>
+      <footer class="site-footer">
+  <div class="footer-content">
+
+    <div class="footer-column">
+      <h3>ABOUT</h3>
+      <a href="#">Contact Us</a>
+      <a href="#">About Us</a>
+      <a href="#">Careers</a>
+      <a href="#">Press</a>
+    </div>
+
+    <div class="footer-column">
+      <h3>HELP</h3>
+      <a href="#">Payments</a>
+      <a href="#">Shipping</a>
+      <a href="#">Cancellation &amp; Returns</a>
+      <a href="#">FAQ</a>
+    </div>
+
+    <div class="footer-column">
+      <h3>CONSUMER POLICY</h3>
+      <a href="#">Terms Of Use</a>
+      <a href="#">Privacy</a>
+      <a href="#">Security</a>
+      <a href="#">Sitemap</a>
+    </div>
+
+    <div class="footer-column">
+      <h3>SOCIAL</h3>
+      <a href="#">Facebook</a>
+      <a href="#">Instagram</a>
+      <a href="#">YouTube</a>
+    </div>
+
+    <div class="footer-contact">
+      <h3>Mail Us</h3>
+      <p>Online Shopping Store</p>
+      <p>Chennai, Tamil Nadu, India</p>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <span>🛍️ Become a Seller</span>
+    <span>© 2026 Online Shopping Store</span>
+    <span>💳 Secure Payments</span>
+  </div>
+</footer>
+
+    </footer>
+    <script>
+      const trigger = document.getElementById("accountTrigger");
+      const dropdown = document.getElementById("accountDropdown");
+
+      trigger.addEventListener("click", () => {
+         dropdown.classList.toggle("open");
+      });
+      
+      // MORE
+      const moreTrigger = document.getElementById("moreTrigger");
+      const moreDropdown = document.getElementById("moreDropdown");
+
+      moreTrigger.addEventListener("click", () => {
+         moreDropdown.classList.toggle("open");
+      });
+        //LIST OF ITEMS
+      const categories = document.querySelectorAll(".category");
+
+      categories.forEach((category) => {
+        category.addEventListener("click", (event) => {
+         event.preventDefault();
+
+         document.querySelector(".category.active")?.classList.remove("active");
+         category.classList.add("active");
+       });
+      }); 
+
+    // FOR YOU
+       const products = {
+         "For You": [
+           { name: "Water Bottle", price: "₹299", icon: "🍼" },
+           { name: "Face Wash", price: "₹199", icon: "🧴" },
+           { name: "Fashion Shirt", price: "₹599", icon: "👕" }
+          ],
+          "Fashion": [
+           { name: "Casual Shirt", price: "₹599", icon: "👕" },
+           { name: "Handbag", price: "₹899", icon: "👜" }
+          ],
+          "Mobiles": [
+          { name: "Smartphone", price: "₹12,999", icon: "📱" },
+          { name: "Wireless Earbuds", price: "₹1,499", icon: "🎧" }
+          ],
+          "Electronics": [
+          { name: "Laptop", price: "₹45,999", icon: "💻" },
+          { name: "Wireless Headphones", price: "₹1,999", icon: "🎧" },
+          { name: "Smart TV", price: "₹24,999", icon: "📺" },
+          { name: "Bluetooth Speaker", price: "₹1,499", icon: "🔊" },
+          { name: "Power Bank", price: "₹999", icon: "🔋" }
+          ],
+
+          "Beauty": [
+          { name: "Face Wash", price: "₹199", icon: "🧴" },
+  { name: "Lipstick", price: "₹499", icon: "💄" },
+  { name: "Perfume", price: "₹899", icon: "🌸" },
+  { name: "Moisturizer", price: "₹349", icon: "🧴" },
+  { name: "Makeup Brush Set", price: "₹599", icon: "🖌️" }
+],
+
+"Home": [
+  { name: "Bedsheet Set", price: "₹899", icon: "🛏️" },
+  { name: "Table Lamp", price: "₹699", icon: "💡" },
+  { name: "Wall Clock", price: "₹499", icon: "🕒" },
+  { name: "Cushion Set", price: "₹599", icon: "🛋️" },
+  { name: "Storage Basket", price: "₹399", icon: "🧺" }
+],
+
+"Appliances": [
+  { name: "Mixer Grinder", price: "₹2,499", icon: "🥣" },
+  { name: "Electric Kettle", price: "₹999", icon: "🫖" },
+  { name: "Air Fryer", price: "₹4,999", icon: "🍟" },
+  { name: "Vacuum Cleaner", price: "₹5,999", icon: "🧹" },
+  { name: "Room Heater", price: "₹2,199", icon: "♨️" }
+],
+
+"Toys & Baby": [
+  { name: "Building Blocks", price: "₹499", icon: "🧱" },
+  { name: "Teddy Bear", price: "₹699", icon: "🧸" },
+  { name: "Baby Blanket", price: "₹599", icon: "🍼" },
+  { name: "Remote Control Car", price: "₹999", icon: "🚗" },
+  { name: "Baby Feeding Set", price: "₹349", icon: "🍼" }
+],
+
+"Food": [
+  { name: "Dry Fruits Pack", price: "₹499", icon: "🥜" },
+  { name: "Chocolate Box", price: "₹299", icon: "🍫" },
+  { name: "Coffee Powder", price: "₹399", icon: "☕" },
+  { name: "Green Tea", price: "₹249", icon: "🍵" },
+  { name: "Snack Combo", price: "₹199", icon: "🍿" }
+],
+
+"Auto Accessories": [
+  { name: "Car Phone Holder", price: "₹499", icon: "📱" },
+  { name: "Car Seat Cover", price: "₹1,999", icon: "🚘" },
+  { name: "Tyre Inflator", price: "₹1,499", icon: "🛞" },
+  { name: "Car Cleaning Kit", price: "₹699", icon: "🧽" },
+  { name: "Bike Helmet", price: "₹1,299", icon: "⛑️" }
+],
+
+"Sports": [
+  { name: "Cricket Bat", price: "₹1,499", icon: "🏏" },
+  { name: "Football", price: "₹799", icon: "⚽" },
+  { name: "Yoga Mat", price: "₹599", icon: "🧘" },
+  { name: "Skipping Rope", price: "₹299", icon: "🪢" },
+  { name: "Badminton Racket", price: "₹999", icon: "🏸" }
+],
+
+"Furniture": [
+  { name: "Study Table", price: "₹4,999", icon: "🪑" },
+  { name: "Office Chair", price: "₹3,499", icon: "💺" },
+  { name: "Bookshelf", price: "₹2,999", icon: "📚" },
+  { name: "Shoe Rack", price: "₹1,999", icon: "🗄️" },
+  { name: "Coffee Table", price: "₹2,499", icon: "🪵" }
+],
+
+"Books": [
+  { name: "Story Book", price: "₹299", icon: "📖" },
+  { name: "Science Guide", price: "₹499", icon: "🔬" },
+  { name: "Notebook Set", price: "₹199", icon: "📓" },
+  { name: "Drawing Book", price: "₹149", icon: "🎨" },
+  { name: "Dictionary", price: "₹399", icon: "📚" }
+],
+
+"2 Wheelers": [
+  { name: "City Bicycle", price: "₹8,999", icon: "🚲" },
+  { name: "Electric Scooter", price: "₹74,999", icon: "🛵" },
+  { name: "Scooter Helmet", price: "₹1,299", icon: "🪖" },
+  { name: "Bike Gloves", price: "₹699", icon: "🧤" },
+  { name: "Bicycle Lock", price: "₹399", icon: "🔒" }
+]
+
+        };
+
+        const productTitle = document.getElementById("productTitle");
+        const productList = document.getElementById("productList");
+
+        function showProducts(categoryName) {
+  const items = products[categoryName] || [];
+
+  productTitle.textContent = categoryName;
+
+  // Indha product card code-a inga podunga
+  productList.innerHTML = items.map((product) => `
+    <article class="product-card">
+      <div class="product-image">${product.icon}</div>
+      <h3>${product.name}</h3>
+      <p>${product.price}</p>
+      <button
+        class="add-to-cart"
+        data-name="${product.name}"
+        data-price="${product.price}"
+        data-icon="${product.icon}">
+        Add to Cart
+      </button>
+    </article>
+  `).join("");
+}
+
+document.querySelectorAll(".category").forEach((category) => {
+  category.addEventListener("click", (event) => {
+    event.preventDefault();
+
+    document.querySelector(".category.active")?.classList.remove("active");
+    category.classList.add("active");
+
+    showProducts(category.querySelectorAll("span")[1].textContent.trim());
+  });
+});
+
+showProducts("For You");
+
+// CART
+const cart = [];
+
+const cartPanel = document.getElementById("cartPanel");
+const cartItems = document.getElementById("cartItems");
+const cartTotal = document.getElementById("cartTotal");
+const orderMessage = document.getElementById("orderMessage");
+
+// Product button click: cart-la add pannum
+productList.addEventListener("click", (event) => {
+  if (!event.target.classList.contains("add-to-cart")) return;
+
+  const button = event.target;
+  const name = button.dataset.name;
+  const priceText = button.dataset.price;
+  const price = Number(priceText.replace(/[^\d]/g, ""));
+  const icon = button.dataset.icon;
+
+  cart.push({ name, price, priceText, icon });
+  renderCart();
+});
+
+// Cart click: cart details kaattum
+document.getElementById("cartTrigger").addEventListener("click", (event) => {
+  event.preventDefault();
+  cartPanel.hidden = !cartPanel.hidden;
+  renderCart();
+});
+
+function renderCart() {
+  if (cart.length === 0) {
+    cartItems.innerHTML = "<p>Cart empty-a irukku.</p>";
+    cartTotal.textContent = "";
+    return;
+  }
+
+  cartItems.innerHTML = cart.map((item) => `
+    <div class="cart-product">
+      <span>${item.icon}</span>
+      <span>${item.name}</span>
+      <span>${item.priceText}</span>
+    </div>
+  `).join("");
+
+  const total = cart.reduce((sum, item) => sum + item.price, 0);
+  cartTotal.textContent = `Total: ₹${total.toLocaleString("en-IN")}`;
+}
+
+// Order place pannina order details kaattum
+document.getElementById("placeOrderButton").addEventListener("click", () => {
+  if (cart.length === 0) {
+    orderMessage.textContent = "Mudhalil oru product-a cart-la add pannunga.";
+    return;
+  }
+
+  const total = cart.reduce((sum, item) => sum + item.price, 0);
+
+  orderMessage.innerHTML = `
+    <h3>Order placed successfully!</h3>
+    <p>Products: ${cart.map((item) => item.name).join(", ")}</p>
+    <p>Order total: ₹${total.toLocaleString("en-IN")}</p>
+  `;
+
+  cart.length = 0;
+  renderCart();
+});
+// locationmap
+const selectLocation = document.getElementById("selectLocation");
+
+selectLocation.addEventListener("click", (event) => {
+  event.preventDefault();
+
+  const place = prompt("Area name or PIN code enter pannunga:");
+  if (!place || !place.trim()) return;
+
+  const mapUrl =
+    "https://www.google.com/maps/search/?api=1&query=" +
+    encodeURIComponent(place.trim());
+
+  window.open(mapUrl, "_blank");
+});
+
+    </script>
+</body>
+</html>
